@@ -408,6 +408,8 @@ html[data-theme="light"]{--dim:#62625f}
 .scene-phone .scene-shot img{object-position:top center}
 .scene-phone-a{right:19%;bottom:7%}
 .scene-phone-b{right:4%;bottom:14%}
+.scene-diagram{background:#efefec}
+.scene-diagram img{object-fit:contain}
 .scene-zoom{display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,var(--panel-2),var(--bg) 70%)}
 .scene-zoom-frame{position:absolute;inset:0}
 .scene-zoom-ring{position:absolute;width:32%;aspect-ratio:1;border:1px solid var(--line-strong);border-radius:50%;box-shadow:0 0 0 18px color-mix(in srgb,var(--text) 4%,transparent)}

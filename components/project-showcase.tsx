@@ -140,7 +140,7 @@ function ProjectScene({ project, progress }: { project: Project; progress: Motio
     case "neurolearn-ai":
       return <ZoomScene project={project} progress={progress} />;
     case "cardioagent-ops":
-      return <WaveScene project={project} progress={progress} />;
+      return <DiagramScene project={project} progress={progress} />;
     case "fakeguard-ai":
       return <ScanScene project={project} progress={progress} />;
     case "emotion-recognition-speech":
@@ -156,6 +156,24 @@ function Shot({ src, alt, sizes, className = "" }: { src: string; alt: string; s
   return (
     <div className={`scene-shot ${className}`}>
       <Image src={src} alt={alt} fill sizes={sizes} />
+    </div>
+  );
+}
+
+/** CardioAgent-Ops: the listen → classify → explain overview diagram settles into place. */
+function DiagramScene({ project, progress }: { project: Project; progress: MotionValue<number> }) {
+  const scale = useTransform(progress, [0.2, 1], [1.08, 1]);
+  return (
+    <div className="scene scene-diagram">
+      <motion.div className="scene-fill" style={{ scale }}>
+        <Image
+          src="/images/projects/cardioagent-ops-overview.svg"
+          alt={`${project.title} overview: a heart sound recording is classified by five separate models (Decision Tree, linear SVM, RBF SVM, CNN, VGG16) with no combined verdict, then explained in a report with cited guideline passages`}
+          fill
+          unoptimized
+          sizes="(min-width: 1024px) 50vw, 92vw"
+        />
+      </motion.div>
     </div>
   );
 }
