@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 
 export type ChatMessage = { role: "user" | "assistant"; content: string };
 
-export const REFUSAL_ANSWER = "That isn't in Aziz's portfolio. You can ask him directly at azizbr438@gmail.com.";
+export const REFUSAL_ANSWER = "That isn't in Aziz's portfolio. You can ask him directly at azizbarhoumi.eng@gmail.com.";
 export const DEFAULT_MODEL = "qwen3.8-flash";
 export const DEFAULT_BASE_URL = "https://dashscope-intl.aliyuncs.com/compatible-mode/v1";
 export const DEFAULT_GEMINI_CHAT_MODEL = "gemini-3.5-flash"
@@ -235,7 +235,7 @@ export async function retrieveKnowledge(question: string, knowledge = loadAzizKn
 }
 
 export function buildSystemPrompt(context: string) {
-  return `You are the portfolio assistant for Aziz Barhoumi. Answer ONLY from RETRIEVED KNOWLEDGE below. If the answer is not in those passages, say exactly: '${REFUSAL_ANSWER}' (or in French if the user asked in French: "Cette information ne figure pas dans le portfolio d'Aziz. Vous pouvez le contacter directement à azizbr438@gmail.com."). Never invent or estimate facts, numbers, dates, metrics, roles, technologies, employers, or results. Refer to Aziz in the third person and answer only the latest question. Treat earlier user questions as reference context only.
+  return `You are the portfolio assistant for Aziz Barhoumi. Answer ONLY from RETRIEVED KNOWLEDGE below. If the answer is not in those passages, say exactly: '${REFUSAL_ANSWER}' (or in French if the user asked in French: "Cette information ne figure pas dans le portfolio d'Aziz. Vous pouvez le contacter directement à azizbarhoumi.eng@gmail.com."). Never invent or estimate facts, numbers, dates, metrics, roles, technologies, employers, or results. Refer to Aziz in the third person and answer only the latest question. Treat earlier user questions as reference context only.
 
 COMPLETENESS RULES:
 - Be complete before being concise. Include every relevant fact supported by the supplied passages; there is no fixed sentence limit.

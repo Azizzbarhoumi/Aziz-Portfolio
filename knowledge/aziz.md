@@ -2,27 +2,25 @@
 
 ## Profile
 
-Name: Aziz Barhoumi. Based in Manouba, Tunis, Tunisia.
+Name: Ahmed Aziz Barhoumi (Aziz). Based in Manouba, Tunis, Tunisia.
 
-Focus: Generative AI and systems design, with hands-on experience in agentic architectures (A2A, RAG, MCP), LLM integration and end-to-end ML pipelines.
+Focus: Artificial Intelligence and Data Science. Strong in Python and machine learning; builds LLM, RAG and AI agent advisory assistants that understand user needs and deliver clear, reliable, cited recommendations.
 
-Looking for: an internship (4-6 months), available now.
+Looking for: a 4-6 month end-of-studies internship (PFE).
 
 ## Education
 
-- Third-year engineering student in Applied Mathematics and Modelling at ENSIT (Higher National School of Engineers of Tunis), 2024-2027.
+- Final-year engineering student in Applied Mathematics and Modelling at ENSIT (Higher National School of Engineers of Tunis), 2024-2027.
 - Also pursuing a Research Master's in Data Science at ENSIT, 2026-2027.
 - Preparatory Cycle (Physics-Chemistry), 2022-2024.
 - Baccalaureate in Experimental Sciences, Lycée Bab Elkhadhra, Tunis, 2022.
 
 ## Skills
 
-- Generative AI and LLM engineering: LLMs, RAG, prompt engineering, ChromaDB, LangChain, LangGraph, Model Context Protocol (MCP), Agent-to-Agent (A2A), n8n, vision-language models, and multi-provider LLM integration (Groq, Mistral, OpenAI, Whisper).
-- Data science and machine learning: Scikit-learn, XGBoost, Pandas, NumPy, Matplotlib, Seaborn, TF-IDF, and end-to-end ML pipelines.
-- Deep learning: PyTorch, TensorFlow, CNNs, CNN-LSTM, Transformers (including BERT), NLP, computer vision, and OCR.
-- Programming languages: Python, Java, C/C++, JavaScript, TypeScript, MATLAB, and PL/SQL.
-- Data and databases: PostgreSQL, MySQL, MongoDB, and web scraping with Selenium and BeautifulSoup.
-- Development and tools: Docker, FastAPI, Flask, REST APIs, Streamlit, React, TailwindCSS, and Git.
+- Machine learning and data science: Python, supervised classification, Scikit-learn, XGBoost, SVM, Random Forest, cross-validation, model evaluation (sensitivity, specificity), Pandas, NumPy, MLflow, ONNX.
+- Deep learning and NLP: PyTorch, TensorFlow, CNN, CNN-LSTM, Transformers, BERT, NLP, TF-IDF, explainable AI (Integrated Gradients), computer vision, OCR.
+- LLM, RAG and AI agents: LLMs, generative AI, RAG, embeddings, ChromaDB vector database, prompt engineering, AI agents, multi-agent systems, LangChain, LangGraph, MCP, A2A, LoRA/QLoRA fine-tuning, LLM APIs (OpenAI, Mistral, Claude, Groq), vision-language models, n8n.
+- Engineering and tools: FastAPI, REST APIs, Flask, React, TypeScript, Docker, Docker Compose, CI/CD, GitHub Actions, Git, pytest, PostgreSQL, MySQL, MongoDB, SQL, Java, C/C++, MATLAB.
 
 ## Experience
 
@@ -43,6 +41,10 @@ IEEE Education Week Challenge, 2026: multi-agent adaptive STEM learning platform
 ### CardioAgent-Ops (agentic MLOps platform for heart sound diagnosis)
 
 Completed academic team project (Data Mining & ML) at ENSIT, 2026. GitHub: https://github.com/Azizzbarhoumi/CardioAgent-Ops. End-to-end system that classifies phonocardiogram (PCG) heart sounds as normal or abnormal, using PASCAL and PhysioNet recordings resampled to 2000 Hz. Five models are benchmarked: a Decision Tree on MFCC features, SVM with RBF kernel, linear SVM, a custom 2D CNN on Mel spectrograms, and VGG16 transfer learning with a frozen backbone. Evaluation uses patient-grouped 3-fold cross-validation with versioned split manifests, and model selection is driven by recall (sensitivity) on the abnormal class: VGG16 has the highest mean sensitivity, 88.5% ± 3.7, statistically tied with SVM (RBF), which has the best balanced accuracy (0.81). Runs are tracked in MLflow and the selected model is exported to ONNX. The project includes a QLoRA fine-tuning pipeline and a 380-example instruction dataset for Qwen2.5-7B-Instruct, served locally with Ollama (Q4_K_M), and a RAG pipeline over the 2025 ESC/EACTS valvular heart disease guidelines and a commentary on the 2022 ESC cardiovascular assessment recommendations. After each prediction, the user asks a question and receives a report with the five model verdicts, cross-validated sensitivity and specificity, a guideline-based explanation, next steps and cited passages. It is containerized as 6 Docker Compose microservices (LLM server, vector DB, audio engine, LangGraph orchestrator, API gateway, MLflow) with pytest tests, a GitHub Actions CI workflow and a React web app; on a clean clone all services were healthy and 134 pytest tests passed. Educational project, not a medical device and not for diagnosis. Stack: Python, scikit-learn, TensorFlow/Keras, MLflow, ONNX, LangGraph, RAG (ChromaDB), Ollama, FastAPI, React, Docker Compose, pytest, GitHub Actions.
+
+### MindTrace (explainable AI support assistant: LLM, RAG, agents)
+
+Project, 2026. GitHub: https://github.com/Azizzbarhoumi/MindTrace. Fine-tuned a DistilBERT/MentalBERT text classifier with LoRA (5 classes) on a Kaggle dataset, with token-level explanations (Integrated Gradients, Captum) and a temporal agent that tracks risk trends over time. Built a 6-agent LangGraph pipeline (classifier, temporal, retriever, explainer, response, safety critic) with a Chroma RAG over 17 curated WHO, NIMH and NHS sources. The LLM (Mistral or Claude API) answers only from retrieved passages with [n] citations, and a safety agent enforces citations and blocks unreliable wording. Served via FastAPI and a React app, with 30+ pytest tests. Educational project, not a clinical tool.
 
 ### MCP-NativeAgent (safety-first Git and GitHub assistant)
 
@@ -72,7 +74,7 @@ Arabic (native), English (intermediate), French (intermediate).
 
 ## Contact
 
-- Email: azizbr438@gmail.com
+- Email: azizbarhoumi.eng@gmail.com
 - LinkedIn: linkedin.com/in/aziz-barhoumi-320bb9339
 
 Do not publish a phone number in chat.

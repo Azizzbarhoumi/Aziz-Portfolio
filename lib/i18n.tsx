@@ -69,7 +69,7 @@ const translations: Record<Language, Record<string, string>> = {
 
     // Experience
     "experience.eyebrow": "EXPERIENCE",
-    "experience.title": "Experience",
+    "experience.title": "Experience\n& projects",
 
     // Education
     "education.eyebrow": "EDUCATION",
@@ -178,7 +178,7 @@ const translations: Record<Language, Record<string, string>> = {
 
     // Experience
     "experience.eyebrow": "EXPÉRIENCE & LEADERSHIP",
-    "experience.title": "Expérience",
+    "experience.title": "Expérience\n& projets",
 
     // Education
     "education.eyebrow": "FORMATION",

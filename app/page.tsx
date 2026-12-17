@@ -36,11 +36,11 @@ const skillsFr = [
 const experiencesEn = [
   {
     date: "SECOND-YEAR INTERNSHIP · 2 MONTHS",
-    title: "AI Agricultural Platform · Talan",
-    place: "Second place · Talan internship challenge",
+    title: "AgriConnect, Multi-Agent GenAI Platform · Talan Tunisie",
+    place: "2nd place · Talan internship challenge",
     href: "/projects/agriconnect",
     linkLabel: "Explore AgriConnect case study",
-    whatIDid: "Led end-to-end FastAPI backend development and multi-agent pipeline integration for farmer advisory and pest detection.",
+    whatIDid: "Led a generative AI advisory platform with specialised agents (agricultural, regulatory, financial) and VLM-based pest detection; the regulatory agent answers compliance questions from PAC, TelePAC, FranceAgriMer and CERFA documents. Built the Python FastAPI back end end to end.",
   },
   {
     date: "FIRST-YEAR INTERNSHIP · 2 MONTHS · 2024",
@@ -48,7 +48,7 @@ const experiencesEn = [
     place: "Automated research workflow",
     href: "/projects/proverdy-data-extraction",
     linkLabel: "Explore ProVerdy case study",
-    whatIDid: "Built automated scraping pipelines with Selenium and BeautifulSoup to extract MENA financial/sustainability reports and LinkedIn profiles.",
+    whatIDid: "Built automated scraping pipelines with Selenium and BeautifulSoup to automate the extraction of financial and sustainability reports from MENA sources.",
   },
   {
     date: "LEADERSHIP",
@@ -61,11 +61,11 @@ const experiencesEn = [
 const experiencesFr = [
   {
     date: "STAGE DE 2E ANNÉE · 2 MOIS",
-    title: "Plateforme d’IA agricole · Talan",
+    title: "AgriConnect, plateforme GenAI multi-agents · Talan Tunisie",
     place: "2e place · Challenge de stage Talan",
     href: "/projects/agriconnect",
     linkLabel: "Explorer l'étude de cas AgriConnect",
-    whatIDid: "Conception du backend FastAPI de bout en bout et intégration multi-agents pour le conseil agricole et la détection visuelle de nuisibles (2e place).",
+    whatIDid: "Pilotage d’une plateforme de conseil en IA générative avec des agents spécialisés (agricole, réglementaire, financier) et une détection de nuisibles par VLM ; l’agent réglementaire répond aux questions de conformité à partir des documents PAC, TelePAC, FranceAgriMer et CERFA. Backend Python FastAPI réalisé de bout en bout.",
   },
   {
     date: "STAGE DE 1RE ANNÉE · 2 MOIS · 2024",
@@ -73,7 +73,7 @@ const experiencesFr = [
     place: "Workflow de recherche automatisé",
     href: "/projects/proverdy-data-extraction",
     linkLabel: "Explorer l'étude de cas ProVerdy",
-    whatIDid: "Développement d'un outil de scraping automatisé avec Selenium et BeautifulSoup pour extraire des rapports financiers/ESG et profils LinkedIn.",
+    whatIDid: "Développement d'un outil de scraping automatisé avec Selenium et BeautifulSoup pour automatiser l’extraction de rapports financiers et de durabilité de sources MENA.",
   },
   {
     date: "ENGAGEMENT ASSOCIATIF",
@@ -81,6 +81,20 @@ const experiencesFr = [
     place: "IEEE ENSIT Student Branch",
     whatIDid: "Gestion des opérations RH, accueil et intégration des membres, et animation des initiatives de la branche étudiante.",
   },
+];
+
+const resumeProjectsEn = [
+  { date: "PROJECT · 2026", title: "CardioAgent-Ops · ML, LLM & RAG decision support", place: "Heart-sound diagnosis", href: "/projects/cardioagent-ops", linkLabel: "Explore CardioAgent-Ops case study", whatIDid: "Heart-sound (PCG) classifier on PASCAL and PhysioNet (best sensitivity 88.5%, patient-grouped 3-fold CV) with MLflow and ONNX; QLoRA fine-tuned Qwen2.5-7B with a ChromaDB RAG over ESC 2025 guidelines; LangGraph agents in 6 Docker Compose microservices with CI/CD and a React app." },
+  { date: "PROJECT · 2026", title: "MindTrace · Explainable AI support assistant", place: "LLM, RAG & agents", href: "/projects/mindtrace", linkLabel: "Explore MindTrace case study", whatIDid: "LoRA fine-tuned MentalBERT classifier (5 classes) with Integrated Gradients explanations; 6-agent LangGraph pipeline with a Chroma RAG over 17 WHO/NIMH/NHS sources, cited answers and a safety critic; FastAPI, React and 30+ pytest tests." },
+  { date: "IEEE EDUCATION WEEK · 2026", title: "NeuroLearn AI · Multi-agent personalised learning", place: "IEEE Education Week Challenge 2026", href: "/projects/neurolearn-ai", linkLabel: "Explore NeuroLearn AI case study", whatIDid: "Multi-agent generative AI platform (Visual, Game Zone, Storytelling agents) with LLM routing across Groq, Mistral and OpenAI Whisper; user profiling with 85%+ detection accuracy drives personalised content." },
+  { date: "SECOND-YEAR PROJECT · 2026", title: "FakeGuard AI · Fake news detection", place: "NLP & machine learning", href: "/projects/fakeguard-ai", linkLabel: "Explore FakeGuard AI case study", whatIDid: "NLP pipeline on WELFake (TF-IDF, transformers): BERT outperformed CNN-LSTM and classical baselines; React web app accepting text, URLs, PDFs and images." },
+];
+
+const resumeProjectsFr = [
+  { date: "PROJET · 2026", title: "CardioAgent-Ops · Aide à la décision ML, LLM & RAG", place: "Diagnostic des bruits cardiaques", href: "/projects/cardioagent-ops", linkLabel: "Explorer l'étude de cas CardioAgent-Ops", whatIDid: "Classifieur de bruits cardiaques (PCG) sur PASCAL et PhysioNet (meilleure sensibilité 88,5 %, validation croisée à 3 plis groupée par patient) avec MLflow et ONNX ; Qwen2.5-7B affiné en QLoRA avec un RAG ChromaDB sur les recommandations ESC 2025 ; agents LangGraph dans 6 microservices Docker Compose avec CI/CD et une application React." },
+  { date: "PROJET · 2026", title: "MindTrace · Assistant de soutien à IA explicable", place: "LLM, RAG & agents", href: "/projects/mindtrace", linkLabel: "Explorer l'étude de cas MindTrace", whatIDid: "Classifieur MentalBERT affiné en LoRA (5 classes) avec explications Integrated Gradients ; pipeline LangGraph à 6 agents avec un RAG Chroma sur 17 sources OMS/NIMH/NHS, réponses citées et critique de sécurité ; FastAPI, React et plus de 30 tests pytest." },
+  { date: "IEEE EDUCATION WEEK · 2026", title: "NeuroLearn AI · Apprentissage personnalisé multi-agents", place: "IEEE Education Week Challenge 2026", href: "/projects/neurolearn-ai", linkLabel: "Explorer l'étude de cas NeuroLearn AI", whatIDid: "Plateforme d’IA générative multi-agents (agents Visuel, Game Zone, Storytelling) avec routage LLM entre Groq, Mistral et OpenAI Whisper ; profilage utilisateur à plus de 85 % de précision pour des contenus personnalisés." },
+  { date: "PROJET DE 2E ANNÉE · 2026", title: "FakeGuard AI · Détection de fausses informations", place: "NLP & machine learning", href: "/projects/fakeguard-ai", linkLabel: "Explorer l'étude de cas FakeGuard AI", whatIDid: "Pipeline NLP sur WELFake (TF-IDF, transformers) : BERT a surpassé le CNN-LSTM et les modèles classiques ; application React acceptant texte, URLs, PDFs et images." },
 ];
 
 const educationEn = [
@@ -116,6 +130,30 @@ const certifications = [
   "Introduction to AI|365 Data Science",
 ];
 
+type ExperienceItem = { date: string; title: string; place: string; href?: string; linkLabel?: string; whatIDid?: string };
+
+function renderExperienceRow(item: ExperienceItem) {
+  return (
+    <RevealItem className="timeline-row experience-row" key={item.title}>
+      <span data-trace className="trace-anchor" />
+      <motion.span className="timeline-dot" variants={dotIn} />
+      <span className="timeline-date">{item.date}</span>
+      <div className="timeline-copy">
+        <h3>{item.title}</h3>
+        <p>{item.place}</p>
+        {item.whatIDid && <p className="experience-contribution">{item.whatIDid}</p>}
+        {item.href && (
+          <Link className="experience-project-link" href={item.href}>
+            {item.linkLabel}
+            <ArrowUpRight size={14} />
+          </Link>
+        )}
+      </div>
+      {item.href && <ArrowUpRight className="timeline-arrow" size={16} />}
+    </RevealItem>
+  );
+}
+
 export default function Home() {
   const { lang, t } = useI18n();
   const heroRef = useRef<HTMLElement>(null);
@@ -133,6 +171,9 @@ export default function Home() {
 
   const skills = lang === "fr" ? skillsFr : skillsEn;
   const experiences = lang === "fr" ? experiencesFr : experiencesEn;
+  const resumeProjects = lang === "fr" ? resumeProjectsFr : resumeProjectsEn;
+  const internships = experiences.filter((item) => !(item.date.includes("LEADERSHIP") || item.date.includes("ENGAGEMENT")));
+  const leadership = experiences.filter((item) => item.date.includes("LEADERSHIP") || item.date.includes("ENGAGEMENT"));
   const education = lang === "fr" ? educationFr : educationEn;
   const chapters = useMemo(
     () => [
@@ -326,8 +367,15 @@ export default function Home() {
           <div className="timeline-scene" ref={timelineRef}>
           <TimelineTrace target={timelineRef} />
           <RevealGroup className="timeline" stagger={0.12}>
-            {experiences.map((item) =>
-              item.date.includes("LEADERSHIP") || item.date.includes("ENGAGEMENT") ? (
+            <RevealItem className="experience-group-label" key="label-internships">
+              <span className="eyebrow">{lang === "fr" ? "STAGES" : "INTERNSHIPS"}</span>
+            </RevealItem>
+            {internships.map(renderExperienceRow)}
+            <RevealItem className="experience-group-label" key="label-projects">
+              <span className="eyebrow">{lang === "fr" ? "PROJETS" : "PROJECTS"}</span>
+            </RevealItem>
+            {resumeProjects.map(renderExperienceRow)}
+            {leadership.map((item) => (
                 <RevealItem className="leadership-layout" key={item.title}>
                   <span data-trace className="trace-anchor" />
                   <div className="leadership-entry">
@@ -340,26 +388,7 @@ export default function Home() {
                     </div>
                   </div>
                 </RevealItem>
-              ) : (
-                <RevealItem className="timeline-row experience-row" key={item.title}>
-                  <span data-trace className="trace-anchor" />
-                  <motion.span className="timeline-dot" variants={dotIn} />
-                  <span className="timeline-date">{item.date}</span>
-                  <div className="timeline-copy">
-                    <h3>{item.title}</h3>
-                    <p>{item.place}</p>
-                    {item.whatIDid && <p className="experience-contribution">{item.whatIDid}</p>}
-                    {item.href && (
-                      <Link className="experience-project-link" href={item.href}>
-                        {item.linkLabel}
-                        <ArrowUpRight size={14} />
-                      </Link>
-                    )}
-                  </div>
-                  {item.href && <ArrowUpRight className="timeline-arrow" size={16} />}
-                </RevealItem>
-              )
-            )}
+            ))}
           </RevealGroup>
           </div>
         </div>

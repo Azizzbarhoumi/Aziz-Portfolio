@@ -7,7 +7,7 @@ test("the single knowledge file has all requested sections and excludes the phon
   const knowledge = loadAzizKnowledge();
   for (const heading of ["Profile", "Education", "Skills", "Experience", "Projects", "Certifications", "Leadership", "Languages", "Contact"])
     assert.match(knowledge, new RegExp(`## ${heading}`));
-  assert.match(knowledge, /azizbr438@gmail\.com/);
+  assert.match(knowledge, /azizbarhoumi\.eng@gmail\.com/);
   assert.match(knowledge, /linkedin\.com\/in\/aziz-barhoumi-320bb9339/);
   assert.doesNotMatch(knowledge, /\+216|58 714 686/);
 });

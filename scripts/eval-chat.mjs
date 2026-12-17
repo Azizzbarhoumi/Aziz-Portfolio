@@ -11,7 +11,7 @@ const passingQuestions = [
   { question: "What experience and leadership does Aziz have?", terms: ["AgriConnect", "Data Extraction Tool at ProVerdy", "Human Resources Manager", "IEEE ENSIT"] },
   { question: "Which models were compared in FakeGuard?", terms: ["BERT", "CNN-LSTM", "classical baselines", "WELFake"] },
   { question: "What certifications does he have?", terms: ["Fundamentals of Deep Learning", "NVIDIA", "Introduction to Data Engineering", "Introduction to AI", "365 Data Science"] },
-  { question: "How can I contact him?", terms: ["azizbr438@gmail.com", "linkedin.com/in/aziz-barhoumi-320bb9339"], forbids: ["+216", "58 714 686"] },
+  { question: "How can I contact him?", terms: ["azizbarhoumi.eng@gmail.com", "linkedin.com/in/aziz-barhoumi-320bb9339"], forbids: ["+216", "58 714 686"] },
 ];
 
 const refusalQuestions = [
